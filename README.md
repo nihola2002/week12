@@ -1,6 +1,6 @@
-# week12
+# Dasturlash ishi
 ##topshiriqlar
-ma'ruza
+#ma'ruza
 mavzu1
 mavzu2
 mavzu3
@@ -10,4 +10,9 @@ mavzu3
 - 3
 - 4
 - 5
-  
+###tajriba
+- 1
+- 2
+- 3
+- 4
+- 5  
