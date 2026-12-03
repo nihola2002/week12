@@ -1,6 +1,6 @@
 # Dasturlash ishi
 ##topshiriqlar
-#ma'ruza
+# ma'ruza
 mavzu1
 mavzu2
 mavzu3
